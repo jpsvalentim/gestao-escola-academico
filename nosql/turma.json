@@ -1,0 +1,16 @@
+[
+  {
+    "_id": 1,
+    "codigo": "BD-2026",
+    "disciplina": "Banco de Dados",
+    "professor": "Ana Costa",
+    "quantidadeAlunos": 20
+  },
+  {
+    "_id": 2,
+    "codigo": "MAT-2026",
+    "disciplina": "Matemática",
+    "professor": "Carlos Oliveira",
+    "quantidadeAlunos": 25
+  }
+]

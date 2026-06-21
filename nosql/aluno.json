@@ -1,0 +1,36 @@
+[
+  {
+    "_id": 3,
+    "nome": "João Silva",
+    "email": "joao@email.com",
+    "dataNascimento": "2005-03-15",
+    "turma": {
+      "codigo": "BD-2026",
+      "disciplina": "Banco de Dados",
+      "professor": "Ana Costa"
+    },
+    "notas": [
+      {
+        "disciplina": "Banco de Dados",
+        "nota": 8.5
+      }
+    ]
+  },
+  {
+    "_id": 4,
+    "nome": "Maria Souza",
+    "email": "maria@email.com",
+    "dataNascimento": "2004-08-10",
+    "turma": {
+      "codigo": "MAT-2026",
+      "disciplina": "Matemática",
+      "professor": "Carlos Oliveira"
+    },
+    "notas": [
+      {
+        "disciplina": "Matemática",
+        "nota": 9.0
+      }
+    ]
+  }
+]

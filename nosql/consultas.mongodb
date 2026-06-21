@@ -1,0 +1,73 @@
+use('gestao_escolar');
+
+db.aluno.insertMany([
+  {
+    "_id": 3,
+    "nome": "João Silva",
+    "email": "joao@email.com",
+    "dataNascimento": "2005-03-15",
+    "turma": {
+      "codigo": "BD-2026",
+      "disciplina": "Banco de Dados",
+      "professor": "Ana Costa"
+    },
+    "notas": [
+      { "disciplina": "Banco de Dados", "nota": 8.5 }
+    ]
+  },
+  {
+    "_id": 4,
+    "nome": "Maria Souza",
+    "email": "maria@email.com",
+    "dataNascimento": "2004-08-10",
+    "turma": {
+      "codigo": "MAT-2026",
+      "disciplina": "Matemática",
+      "professor": "Carlos Oliveira"
+    },
+    "notas": [
+      { "disciplina": "Matemática", "nota": 9.0 }
+    ]
+  }
+]);
+
+db.professor.insertMany([
+  {
+    "_id": 3,
+    "nome": "Ana Costa",
+    "especialidade": "Banco de Dados"
+  },
+  {
+    "_id": 4,
+    "nome": "Carlos Oliveira",
+    "especialidade": "Matemática"
+  }
+]);
+
+db.turma.insertMany([
+  {
+    "_id": 1,
+    "codigo": "BD-2026",
+    "disciplina": "Banco de Dados",
+    "professor": "Ana Costa",
+    "quantidadeAlunos": 20
+  },
+  {
+    "_id": 2,
+    "codigo": "MAT-2026",
+    "disciplina": "Matemática",
+    "professor": "Carlos Oliveira",
+    "quantidadeAlunos": 25
+  }
+]);
+
+db.aluno.find();
+
+
+db.aluno.find({ nome: "João Silva" });
+
+db.aluno.find({ nome: /silva/i });
+
+db.aluno.find({ "turma.disciplina": "Banco de Dados" });
+
+db.aluno.find({ "notas.nota": { $gte: 8.5 } });
